@@ -1,0 +1,5 @@
+version: '3'
+services:
+  tor-browser-pool:
+    build: .
+    restart: unless-stopped

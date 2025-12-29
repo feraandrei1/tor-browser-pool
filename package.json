@@ -1,0 +1,20 @@
+{
+  "name": "tor-browser-pool",
+  "version": "1.0.0",
+  "description": "Parallel browser instances with Tor IP rotation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:dev": "node index.js",
+    "docker:build": "docker-compose build --no-cache",
+    "docker:up": "docker-compose up"
+  },
+  "keywords": ["tor", "puppeteer", "proxy", "ip-rotation", "browser-automation"],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "puppeteer": "^23.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
